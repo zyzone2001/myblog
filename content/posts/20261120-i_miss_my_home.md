@@ -1,10 +1,17 @@
 +++
-title = '最近真的很想家'
-date = 2026-11-20T23:31:13+09:00
+
 draft = false
+
+title = '最近真的很想家'
+date = '2026-11-20T23:31:13+09:00'
+lastmod = '2026-11-20T23:31:13+09:00'
 description = ""
-categories = ["杂谈"]
-tags = [""] 
+categories = ["随想"]
+tags = [""]
+
+[cover]
+image = ""
+hidden = true
 
 +++
 
