@@ -1,0 +1,16 @@
+/* 元信息 SVG 图标向下移动 3px  */
+svg.lucide {
+    vertical-align: -3px;
+}
+
+/* 统一 SVG 图标与文字的垂直对齐
+svg.lucide {
+    vertical-align: middle;
+}
+*/
+
+/*隐藏Archive页的文章元信息
+.archive-entry .archive-meta {
+    display: none;
+}
+*/

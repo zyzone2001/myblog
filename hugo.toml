@@ -2,27 +2,30 @@ baseURL = 'https://zyzone.top/'
 languageCode = 'zh-cn'
 title = 'ZYZONE'
 theme = 'PaperMod'
+
+#hugo全局设置
 hasCJKLanguage = true #启用中日韩语的字符统计规则
 
 [params]
 #主题全局设置
-defaultTheme = 'auto' #主题跟随
-disableThemeToggle = false #主题切换不显示
+defaultTheme = 'auto' #默认主题跟随
+disableThemeToggle = false #禁用主题切换按钮
 ShowBreadCrumbs = true #显示面包碎导航
-ShowPostNavLinks = true #是否显示上一篇、下一篇
-displayFullLangName = true #显示完整语言名称，暂时没有启用多语言的打算
+displayFullLangName = true #显示完整语言名称 (暂时没有启用多语言的打算)
 mainSections = ["posts"] #指定posts是网站的主要文章板块。
 
 #RSS相关设置
 ShowRssButtonInSectionTermList = true #支持的文章列表、分类或标签列表页面显示RSS订阅按钮
-ShowFullTextinRSS = true #控制RSS中是否包含完整正文
+ShowFullTextinRSS = true #RSS中是否包含完整正文
 
-#文章相关设置
+#文章页面相关设置
 ShowWordCount = true #显示文章字数
-ShowReadingTime = false #展示阅读时间
+ShowReadingTime = true #展示阅读时间
+ShowPostNavLinks = true #显示上一篇、下一篇
 ShowToc = true #博客文章中展示目录
 TocOpen = true #博客目录自动开启
 ShowCodeCopyButtons = true #展示代码复制按钮
+disableScrollToTop = false #禁用返回顶部按钮
 DateFormat = "2006-01-02" #hugo日期标准写法
 
 

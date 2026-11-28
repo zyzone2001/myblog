@@ -9,18 +9,100 @@
     <lastBuildDate>Sat, 28 Nov 2026 12:35:00 +0900</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/tag2/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>测试专用页 Test pages</title>
+      <title>测试专用页 Test page</title>
       <link>http://localhost:1313/posts/2026/test2/</link>
       <pubDate>Sat, 07 Nov 2026 22:36:17 +0900</pubDate>
       <guid>http://localhost:1313/posts/2026/test2/</guid>
       <description>&lt;p&gt;测试&lt;/p&gt;
 &lt;p&gt;Test&lt;/p&gt;
 &lt;p&gt;テスト&lt;/p&gt;
-&lt;p&gt;테스트&lt;/p&gt;</description>
+&lt;p&gt;테스트&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Hugo 支持文章分类（Categories），但&lt;strong&gt;Hugo 能识别分类，不代表 PaperMod 会自动把分类名称显示在文章页面上&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;你现在使用的 PaperMod 默认主要在文章底部显示标签（Tags），而分类通常不会直接显示在文章标题下方。&lt;/p&gt;</description>
       <content:encoded><![CDATA[<p>测试</p>
 <p>Test</p>
 <p>テスト</p>
 <p>테스트</p>
+<hr>
+<p>Hugo 支持文章分类（Categories），但<strong>Hugo 能识别分类，不代表 PaperMod 会自动把分类名称显示在文章页面上</strong>。</p>
+<p>你现在使用的 PaperMod 默认主要在文章底部显示标签（Tags），而分类通常不会直接显示在文章标题下方。</p>
+<p>readmex.com</p>
+<h2 id="1-hugo-的分类功能本身是存在的"><strong>1 Hugo 的分类功能本身是存在的</strong></h2>
+<p>例如，你在某篇文章的 Front Matter 中写：</p>
+<pre tabindex="0"><code>+++
+title = &#34;我的日本留学生活&#34;
+date = 2026-11-28T12:00:00+09:00
+
+categories = [&#34;留学生活&#34;]
+tags = [&#34;日本&#34;, &#34;大学生活&#34;]
++++
+</code></pre><p>Hugo 会自动识别这些分类和标签，并生成相应的页面。</p>
+<p>gohugo.io</p>
+<table>
+	<thead>
+			<tr>
+					<th>项目</th>
+					<th>对应页面</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>全部分类</td>
+					<td><code>/categories/</code></td>
+			</tr>
+			<tr>
+					<td>留学生活分类</td>
+					<td><code>/categories/留学生活/</code></td>
+			</tr>
+			<tr>
+					<td>全部标签</td>
+					<td><code>/tags/</code></td>
+			</tr>
+	</tbody>
+</table>
+<p>不过，你进入文章时，不一定会直接看到「留学生活」这个分类名称。</p>
+<h2 id="2-如果想在文章标题下方显示分类"><strong>2 如果想在文章标题下方显示分类</strong></h2>
+<p>你之前已经自定义过 <code>post_meta.html</code>，让文章显示：</p>
+<h3 id="11-我的日本留学生活"><strong>1.1 我的日本留学生活</strong></h3>
+<p>发表于：2026-11-28 | 更新于：2026-11-28 | 字数：1200</p>
+<p>可以继续增加分类：</p>
+<h3 id="12-我的日本留学生活"><strong>1.2 我的日本留学生活</strong></h3>
+<p>发表于：2026-11-28 | 更新于：2026-11-28 | 字数：1200 | 分类：留学生活</p>
+<p>打开：</p>
+<pre tabindex="0"><code>D:\myblog\layouts\_partials\post_meta.html
+</code></pre><p>在你现有的字数统计代码之后、最终的 <code>{{- with $meta }}</code> 之前，添加：</p>
+<pre tabindex="0"><code>{{/* 显示文章分类 */}}
+{{- with .GetTerms &#34;categories&#34; -}}
+    {{- $categories := slice -}}
+    {{- range . -}}
+        {{- $categories = $categories | append (printf &#34;&lt;a href=\&#34;%s\&#34;&gt;%s&lt;/a&gt;&#34; .RelPermalink .LinkTitle) -}}
+    {{- end -}}
+    {{- $meta = $meta | append (printf &#34;&lt;span&gt;分类：%s&lt;/span&gt;&#34; (delimit $categories &#34;、&#34;)) -}}
+{{- end -}}
+</code></pre><p>这段代码会自动读取每篇文章的 <code>categories</code>，并生成可以点击的分类链接。</p>
+<p>因为你之前的模板使用：</p>
+<pre tabindex="0"><code>{{- delimit . &#34;&amp;nbsp;|&amp;nbsp;&#34; | safeHTML -}}
+</code></pre><h4 id="121所以新增的分类">1.2.1所以新增的分类</h4>
+<p>也会自动用 <code>|</code> 与其他文章信息分隔。</p>
+<h4 id="122-需要注意">1.2.2 需要注意</h4>
+<p><code>post_meta.html</code> 是共用组件，因此这个修改可能同时影响首页的文章列表和文章详情页。</p>
+<h2 id="3-年份文件夹和分类是两回事"><strong>3 年份文件夹和分类是两回事</strong></h2>
+<p>你刚才整理的目录：</p>
+<pre tabindex="0"><code>posts/
+├── _index.md
+├── 2026/
+│   ├── japan-life.md
+│   └── study.md
+└── 2027/
+    └── travel.md
+</code></pre><p>这里的 <code>2026</code>、<code>2027</code> 只是你管理文件的目录，并不等于文章分类。</p>
+<p>例如，<code>posts/2026/study.md</code> 可以设置：</p>
+<pre tabindex="0"><code>categories = [&#34;技术学习&#34;]
+tags = [&#34;Hugo&#34;, &#34;博客&#34;]
+</code></pre><p>它依然保存在 <code>2026</code> 文件夹内，但逻辑分类属于「技术学习」。</p>
+<p><strong>我的建议：</strong> 继续保持年份文件夹作为文件管理方式，<code>categories</code> 用于区分文章主题，<code>tags</code> 用于描述具体内容。</p>
+<p>对于你的博客，分类可以先保持少量，例如「生活随笔」「技术学习」「旅行记录」。没必要一开始设置得太细。</p>
 ]]></content:encoded>
     </item>
     <item>

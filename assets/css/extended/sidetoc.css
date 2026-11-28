@@ -1,0 +1,55 @@
+
+/* =========================================
+   PaperMod 侧边目录
+   正文保持居中，目录固定在右侧
+   ========================================= */
+
+/* 仅在宽屏电脑上显示侧边目录 */
+@media (min-width: 1500px) {
+
+    /* 1. 控制目录的位置与尺寸 */
+    .post-single .toc {
+        position: fixed;
+
+        /* 水平位置：文章右侧 */
+        left: calc(50% + 450px);
+
+        /* 垂直居中 */
+        top: 50%;
+        transform: translateY(-50%);
+
+        /* 目录宽度 */
+        width: 350px;
+
+        /* 最大高度 */
+        max-height: 80vh;
+
+        /* 其他设置 */
+        margin: 0;
+        box-sizing: border-box;
+        z-index: 10;
+    }
+
+    /* 2. 控制目录内部的间距和滚动 */
+    .post-single .toc .inner {
+        margin: 0;
+        padding: 0px 14px 12px 42px;
+
+        /* 避免目录超出屏幕 */
+        max-height: calc(80vh - 55px);
+        overflow-y: auto;
+        overflow-x: hidden;
+    }
+
+    /* 3. 缩小子目录的缩进 */
+    .post-single .toc .inner li ul {
+        margin-inline-start: 16px;
+    }
+
+    /* 4. 控制目录文字 */
+    .post-single .toc .inner a {
+        font-size: 16px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+}

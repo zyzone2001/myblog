@@ -6,19 +6,6 @@
     <description>Recent content in Categories2 on ZYZONE</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 07 Nov 2026 22:26:17 +0900</lastBuildDate>
     <atom:link href="http://localhost:1313/categories/categories2/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Hello World</title>
-      <link>http://localhost:1313/posts/2026/hello-world/</link>
-      <pubDate>Sat, 07 Nov 2026 22:26:17 +0900</pubDate>
-      <guid>http://localhost:1313/posts/2026/hello-world/</guid>
-      <description>description test</description>
-      <content:encoded><![CDATA[<p>Hello, world。</p>
-<p>你好，世界。</p>
-<p>こんにちは、世界。</p>
-<p>안녕하세요，세상。</p>
-]]></content:encoded>
-    </item>
   </channel>
 </rss>

@@ -23,17 +23,10 @@
       <description></description>
     </item>
     <item>
-      <title>Categories2</title>
-      <link>http://localhost:1313/categories/categories2/</link>
+      <title>Categorie2</title>
+      <link>http://localhost:1313/categories/categorie2/</link>
       <pubDate>Sat, 07 Nov 2026 22:36:17 +0900</pubDate>
-      <guid>http://localhost:1313/categories/categories2/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Categories</title>
-      <link>http://localhost:1313/categories/categories/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/categories/categories/</guid>
+      <guid>http://localhost:1313/categories/categorie2/</guid>
       <description></description>
     </item>
   </channel>
