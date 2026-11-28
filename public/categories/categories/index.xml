@@ -6,25 +6,33 @@
     <description>Recent content in Categories on ZYZONE</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 01:53:36 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 12:35:00 +0900</lastBuildDate>
     <atom:link href="http://localhost:1313/categories/categories/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>test4</title>
-      <link>http://localhost:1313/posts/20261128-test4/</link>
-      <pubDate>Fri, 27 Nov 2026 01:53:36 +0900</pubDate>
-      <guid>http://localhost:1313/posts/20261128-test4/</guid>
-      <description>&lt;h2 id=&#34;1-二级标题&#34;&gt;1 二级标题&lt;/h2&gt;
-&lt;h3 id=&#34;11-三级标题&#34;&gt;1.1 三级标题&lt;/h3&gt;
-&lt;p&gt;测试测试测试&lt;/p&gt;
-&lt;h2 id=&#34;2-二级标题&#34;&gt;2 二级标题&lt;/h2&gt;
-&lt;p&gt;2.1 三级标题&lt;/p&gt;
-&lt;p&gt;test&lt;/p&gt;</description>
-      <content:encoded><![CDATA[<h2 id="1-二级标题">1 二级标题</h2>
-<h3 id="11-三级标题">1.1 三级标题</h3>
-<p>测试测试测试</p>
-<h2 id="2-二级标题">2 二级标题</h2>
-<p>2.1 三级标题</p>
-<p>test</p>
+      <title>测试专用页 Test pages</title>
+      <link>http://localhost:1313/posts/2026/test2/</link>
+      <pubDate>Sat, 07 Nov 2026 22:36:17 +0900</pubDate>
+      <guid>http://localhost:1313/posts/2026/test2/</guid>
+      <description>&lt;p&gt;测试&lt;/p&gt;
+&lt;p&gt;Test&lt;/p&gt;
+&lt;p&gt;テスト&lt;/p&gt;
+&lt;p&gt;테스트&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>测试</p>
+<p>Test</p>
+<p>テスト</p>
+<p>테스트</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Hello World</title>
+      <link>http://localhost:1313/posts/2026/hello-world/</link>
+      <pubDate>Sat, 07 Nov 2026 22:26:17 +0900</pubDate>
+      <guid>http://localhost:1313/posts/2026/hello-world/</guid>
+      <description>description test</description>
+      <content:encoded><![CDATA[<p>Hello, world。</p>
+<p>你好，世界。</p>
+<p>こんにちは、世界。</p>
+<p>안녕하세요，세상。</p>
 ]]></content:encoded>
     </item>
   </channel>

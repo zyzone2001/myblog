@@ -1,7 +1,10 @@
 +++
+
+draft = false
+
 title = 'Hello World'
 date = '2026-11-07T22:26:17+09:00'
-draft = false
+lastmod = '2026-11-07T22:26:17+09:00'
 description = "description test"
 categories = ["categorie1","categories2"]
 tags = ["tag1","tag2"]

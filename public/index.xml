@@ -6,36 +6,16 @@
     <description>Recent content on ZYZONE</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 01:53:36 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 12:35:00 +0900</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>test4</title>
-      <link>http://localhost:1313/posts/20261128-test4/</link>
-      <pubDate>Fri, 27 Nov 2026 01:53:36 +0900</pubDate>
-      <guid>http://localhost:1313/posts/20261128-test4/</guid>
-      <description>&lt;h2 id=&#34;1-二级标题&#34;&gt;1 二级标题&lt;/h2&gt;
-&lt;h3 id=&#34;11-三级标题&#34;&gt;1.1 三级标题&lt;/h3&gt;
-&lt;p&gt;测试测试测试&lt;/p&gt;
-&lt;h2 id=&#34;2-二级标题&#34;&gt;2 二级标题&lt;/h2&gt;
-&lt;p&gt;2.1 三级标题&lt;/p&gt;
-&lt;p&gt;test&lt;/p&gt;</description>
-      <content:encoded><![CDATA[<h2 id="1-二级标题">1 二级标题</h2>
-<h3 id="11-三级标题">1.1 三级标题</h3>
-<p>测试测试测试</p>
-<h2 id="2-二级标题">2 二级标题</h2>
-<p>2.1 三级标题</p>
-<p>test</p>
-]]></content:encoded>
-    </item>
-    <item>
       <title>最近真的很想家</title>
-      <link>http://localhost:1313/posts/20261120-i_miss_my_home/</link>
+      <link>http://localhost:1313/posts/2026/20261120-i_miss_my_home/</link>
       <pubDate>Fri, 20 Nov 2026 23:31:13 +0900</pubDate>
-      <guid>http://localhost:1313/posts/20261120-i_miss_my_home/</guid>
-      <description>&lt;p&gt;说实话最近确实有些想家，每天下午回家在阳台上看着远方发呆。每当抬头看天空看到有飞机飞过，我就会打开 FlightAware 看看这架飞机飞向何方。我会期待这是不是一趟飞往中国的航班。然后想象飞机上的乘客此刻在做什么，在想什么，在听什么歌，落地后谁来迎接。想着想着直到飞机飞向远方再也看不见，只剩下两道航迹云。最后连航迹云也消失不见。想必这时候他们已经平安到家了。&lt;/p&gt;
-&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/post_images/DSC_4101PS.JPG&#34;&gt;&lt;/p&gt;</description>
+      <guid>http://localhost:1313/posts/2026/20261120-i_miss_my_home/</guid>
+      <description>&lt;p&gt;说实话最近确实有些想家，每天下午回家在阳台上看着远方发呆。每当抬头看天空看到有飞机飞过，我就会打开 FlightAware 看看这架飞机飞向何方。我会期待这是不是一趟飞往中国的航班。然后想象飞机上的乘客此刻在做什么，在想什么，在听什么歌，落地后谁来迎接。想着想着直到飞机飞向远方再也看不见，只剩下两道航迹云。最后连航迹云也消失不见。想必这时候他们已经平安到家了。&lt;/p&gt;</description>
       <content:encoded><![CDATA[<p>说实话最近确实有些想家，每天下午回家在阳台上看着远方发呆。每当抬头看天空看到有飞机飞过，我就会打开 FlightAware 看看这架飞机飞向何方。我会期待这是不是一趟飞往中国的航班。然后想象飞机上的乘客此刻在做什么，在想什么，在听什么歌，落地后谁来迎接。想着想着直到飞机飞向远方再也看不见，只剩下两道航迹云。最后连航迹云也消失不见。想必这时候他们已经平安到家了。</p>
-<p><img loading="lazy" src="/post_images/DSC_4101PS.JPG"></p>
+<p><img loading="lazy" src="/post_images/2026/DSC_4101PS.JPG"></p>
 ]]></content:encoded>
     </item>
     <item>
@@ -45,15 +25,6 @@
       <guid>http://localhost:1313/moments/202611152149/</guid>
       <description>&lt;p&gt;所有未来和你有关的人和事，都在等你度过这一关。&lt;/p&gt;</description>
       <content:encoded><![CDATA[<p>所有未来和你有关的人和事，都在等你度过这一关。</p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>Test3</title>
-      <link>http://localhost:1313/posts/test3/</link>
-      <pubDate>Mon, 09 Nov 2026 22:23:00 +0900</pubDate>
-      <guid>http://localhost:1313/posts/test3/</guid>
-      <description>description test</description>
-      <content:encoded><![CDATA[<p>主要测试了模板，分类，标签</p>
 ]]></content:encoded>
     </item>
     <item>
@@ -75,19 +46,25 @@
 ]]></content:encoded>
     </item>
     <item>
-      <title>Test2</title>
-      <link>http://localhost:1313/posts/test2/</link>
+      <title>测试专用页 Test pages</title>
+      <link>http://localhost:1313/posts/2026/test2/</link>
       <pubDate>Sat, 07 Nov 2026 22:36:17 +0900</pubDate>
-      <guid>http://localhost:1313/posts/test2/</guid>
-      <description>description test</description>
-      <content:encoded><![CDATA[<p>第二篇测试文章</p>
+      <guid>http://localhost:1313/posts/2026/test2/</guid>
+      <description>&lt;p&gt;测试&lt;/p&gt;
+&lt;p&gt;Test&lt;/p&gt;
+&lt;p&gt;テスト&lt;/p&gt;
+&lt;p&gt;테스트&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>测试</p>
+<p>Test</p>
+<p>テスト</p>
+<p>테스트</p>
 ]]></content:encoded>
     </item>
     <item>
       <title>Hello World</title>
-      <link>http://localhost:1313/posts/hello-world/</link>
+      <link>http://localhost:1313/posts/2026/hello-world/</link>
       <pubDate>Sat, 07 Nov 2026 22:26:17 +0900</pubDate>
-      <guid>http://localhost:1313/posts/hello-world/</guid>
+      <guid>http://localhost:1313/posts/2026/hello-world/</guid>
       <description>description test</description>
       <content:encoded><![CDATA[<p>Hello, world。</p>
 <p>你好，世界。</p>
