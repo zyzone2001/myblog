@@ -4,7 +4,7 @@ draft = false
 
 title = '博客写作规范'
 date = '2026-12-20T00:24:00+09:00'
-lastmod = ''2026-12-20T00:24:00+09:00'
+lastmod = '2026-12-20T00:24:00+09:00'
 description = "为了保持博客风格统一、排版美观，制定的Markdown写作与排版规范"
 categories = ["Blog"] 
 tags = ["写作规范"] 
