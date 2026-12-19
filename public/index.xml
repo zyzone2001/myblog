@@ -6,8 +6,92 @@
     <description>Recent content on ZYZONE</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:35:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:24:00 +0900</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>博客写作规范</title>
+      <link>http://localhost:1313/posts/2026/20261220-blog_writing_guide/</link>
+      <pubDate>Sun, 20 Dec 2026 00:24:00 +0900</pubDate>
+      <guid>http://localhost:1313/posts/2026/20261220-blog_writing_guide/</guid>
+      <description>为了保持博客风格统一、排版美观，制定的Markdown写作与排版规范</description>
+      <content:encoded><![CDATA[<h2 id="windows-powershell-code">Windows PowerShell Code</h2>
+<h3 id="常用命令">常用命令</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1</span><span>cd D:\myblog <span style="color:#75715e">#进入myblog文件夹</span>
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2</span><span>hugo server <span style="color:#75715e">#启用hugo本地预览</span>
+</span></span></code></pre></div><h3 id="新建md文件">新建<code>.md</code>文件</h3>
+<p>创建post (文章)</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1</span><span>hugo new content posts/&lt;YYYY&gt;/&lt;YYYYMMDD&gt;-&lt;English_title&gt;.md
+</span></span></code></pre></div><blockquote>
+<ul>
+<li>文章按首次发布日期归入对应年份文件夹。</li>
+<li>文件名使用 <code>YYYYMMDD-english_title.md</code> 格式。</li>
+<li>标题原则使用小写英文和数字。英文单词之间使用连字符 <code>_</code>，不是用空格。</li>
+</ul>
+</blockquote>
+<p>创建moment (碎碎念)</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1</span><span>hugo new content posts/&lt;YYYY&gt;/&lt;YYMMDDHHMM&gt;.md
+</span></span></code></pre></div><blockquote>
+<ul>
+<li>碎碎念按首次发布日期归入对应年份文件夹。</li>
+<li>文件名使用 <code>YYYYMMDDHHMM.md</code> 格式</li>
+</ul>
+</blockquote>
+<h2 id="front-matter标准格式">Front Matter标准格式</h2>
+<p>文章顶部的Frontmatter是<code>.toml</code>格式，用 <code>+++</code> 包裹：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1</span><span>+++
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 2</span><span>
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 3</span><span>draft = true
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 4</span><span>
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 5</span><span>title = &#39;&#39;
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 6</span><span>date = &#39;{{ .Date }}&#39;
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 7</span><span>lastmod = &#39;{{ .Date }}&#39;
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 8</span><span>description = &#34;&#34;
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 9</span><span>categories = [&#34;categorie1&#34;,&#34;categories2&#34;]
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">10</span><span>tags = [&#34;tag1&#34;,&#34;tag2&#34;]
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">11</span><span>
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">12</span><span>+++
+</span></span></code></pre></div><p>示例</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1</span><span>+++
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 2</span><span>
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 3</span><span>draft = false #草稿模式，默认开启
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 4</span><span>
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 5</span><span>title = &#39;Hello World&#39; #标题
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 6</span><span>date = &#39;2026-11-07T22:26:17+09:00&#39; #发布日期，时间，时区
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 7</span><span>lastmod = &#39;2026-11-07T22:26:17+09:00&#39; #更新日期，时间，时区
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 8</span><span>description = &#34;description test&#34; #描述
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 9</span><span>categories = [&#34;categorie1&#34;,&#34;categorie2&#34;] #分类
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">10</span><span>tags = [&#34;tag1&#34;,&#34;tag2&#34;] #标签
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">11</span><span>
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">12</span><span>+++
+</span></span></code></pre></div><h2 id="标题">标题</h2>
+<p>文章的标题遵循以下层级</p>
+<pre tabindex="0"><code># 原则不使用
+## 1. 二级标题
+### 1.1 三级标题
+#### 1.1.1 四级标题
+</code></pre><p>标题格式的原则：</p>
+<ol>
+<li>不要使用一级标题<code>#</code></li>
+<li>层级递进：遵循 <code>##</code> -&gt; <code>###</code> -&gt; <code>####</code>，不要跳级</li>
+<li>标题不要<strong>加粗</strong>或<em>倾斜</em>，尽可能简洁明了，不要使用长难句</li>
+</ol>
+<h2 id="图片">图片</h2>
+<h3 id="目录结构">目录结构</h3>
+<p>所有文章图片需要放在 <code>static/images/</code> 的年份目录下：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1</span><span>static/
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2</span><span>└── images/
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3</span><span>    ├── 2026/
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4</span><span>    ├── 2027/
+</span></span><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5</span><span>    └── 2028/
+</span></span></code></pre></div><h3 id="图片插入方式">图片插入方式</h3>
+<p>markdown语法为：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1</span><span>![<span style="color:#f92672">图片描述</span>](<span style="color:#a6e22e">/images/2026/图片名.图片格式</span>)
+</span></span></code></pre></div><h2 id="参考文献">参考文献</h2>
+<ol>
+<li><a href="https://github.com/ruanyf/document-style-guide/tree/master">中文技术文档的写作规范</a>, by <a href="https://github.com/ruanyf">ruanyf </a></li>
+</ol>
+]]></content:encoded>
+    </item>
     <item>
       <title>最近真的很想家</title>
       <link>http://localhost:1313/posts/2026/20261120-i_miss_my_home/</link>
@@ -20,27 +104,27 @@
     </item>
     <item>
       <title></title>
-      <link>http://localhost:1313/moments/202611152149/</link>
+      <link>http://localhost:1313/moments/2026/202611152149/</link>
       <pubDate>Sun, 15 Nov 2026 21:49:36 +0900</pubDate>
-      <guid>http://localhost:1313/moments/202611152149/</guid>
+      <guid>http://localhost:1313/moments/2026/202611152149/</guid>
       <description>&lt;p&gt;所有未来和你有关的人和事，都在等你度过这一关。&lt;/p&gt;</description>
       <content:encoded><![CDATA[<p>所有未来和你有关的人和事，都在等你度过这一关。</p>
 ]]></content:encoded>
     </item>
     <item>
       <title></title>
-      <link>http://localhost:1313/moments/202611080038/</link>
+      <link>http://localhost:1313/moments/2026/202611080038/</link>
       <pubDate>Sun, 08 Nov 2026 00:38:00 +0900</pubDate>
-      <guid>http://localhost:1313/moments/202611080038/</guid>
+      <guid>http://localhost:1313/moments/2026/202611080038/</guid>
       <description>&lt;p&gt;Test2，测试2，テスト2&lt;/p&gt;</description>
       <content:encoded><![CDATA[<p>Test2，测试2，テスト2</p>
 ]]></content:encoded>
     </item>
     <item>
       <title></title>
-      <link>http://localhost:1313/moments/202611080037/</link>
+      <link>http://localhost:1313/moments/2026/202611080037/</link>
       <pubDate>Sun, 08 Nov 2026 00:37:00 +0900</pubDate>
-      <guid>http://localhost:1313/moments/202611080037/</guid>
+      <guid>http://localhost:1313/moments/2026/202611080037/</guid>
       <description>&lt;p&gt;Test，测试，テスト&lt;/p&gt;</description>
       <content:encoded><![CDATA[<p>Test，测试，テスト</p>
 ]]></content:encoded>

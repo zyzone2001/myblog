@@ -28,6 +28,12 @@ ShowCodeCopyButtons = true #展示代码复制按钮
 disableScrollToTop = false #禁用返回顶部按钮
 DateFormat = "2006-01-02" #hugo日期标准写法
 
+#配置代码语法高亮
+[markup.highlight]
+lineNos = true 	#显示代码行号
+lineNumbersInTable = false #把行号和代码分别放在表格的两列中
+style = "monokai" #使用 monokai 风格的语法高亮，其他风格还有"githuhb"
+
 
 #欢迎页面的设置
 [params.homeInfoParams]
